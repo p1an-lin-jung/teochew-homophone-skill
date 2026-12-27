@@ -1,0 +1,10 @@
+{
+  "source_url": "https://github.com/p1an-lin-jung/teochew-g2p/blob/master/pypengim/data/word_dict/homophone_substitution.txt",
+  "raw_url": "https://raw.githubusercontent.com/p1an-lin-jung/teochew-g2p/master/pypengim/data/word_dict/homophone_substitution.txt",
+  "sha256": "0da75183322f22f74defc6fccb7dad1a5ed3b167c35eafb83fc431361fa6c3de",
+  "entries": 622,
+  "checked_at": "2026-12-27T08:46:54+00:00",
+  "updated_at": "2026-12-27T08:46:54+00:00",
+  "doc_sha256": "d7957caa5af1364cc6be47b5f41c13817a1f8e4a77fe3f93998f39d898fc4b12",
+  "doc_updated_at": "2026-12-27T06:35:39+00:00"
+}
